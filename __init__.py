@@ -17,7 +17,7 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 	"""Source operator."""
 
 	#==========================================================================================#
-	# >>>>> OVERRIDABLE METHODS <<<<< #
+	# >>>>> OVERRIDED METHODS <<<<< #
 	#==========================================================================================#
 
 	@override
@@ -39,7 +39,7 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 		:type period: int | None
 		:param filters: Filtering parameters. For more details see parser *README.md*.
 		:type filters: str | None
-		:param pages: Количество запрашиваемых страниц каталога.
+		:param pages: Requested pages count.
 		:type pages: int | None
 		:return: Number of requested catalog pages.
 		:rtype: Sequence[str]
@@ -68,7 +68,7 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 		"""
 
 		return SourceProperties(
-			one_cover = True
+			one_cover = True,
 		)
 
 	@override
@@ -92,7 +92,7 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 		:return: Requests operator.
 		:rtype: WebRequestor
 		"""
-		
+
 		return super()._initialize_requestor()
 
 	@override
@@ -132,7 +132,7 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 
 		:param url: Link to image.
 		:type url: str
-		:param force_mode: Enable images overwritting mode.
+		:param force_mode: Enable images overwriting mode.
 		:type force_mode: bool
 		:return: Image downloading result.
 		:rtype: ImageDownloadingResult

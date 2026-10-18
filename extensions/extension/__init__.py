@@ -12,13 +12,13 @@ class Extension(BaseExtension["SourceOperator", Options]):
 	"""Расширение."""
 
 	#==========================================================================================#
-	# >>>>> OVERRIDABLE METHODS <<<<< #
+	# >>>>> OVERRIDED METHODS <<<<< #
 	#==========================================================================================#
 
 	@override
 	def _export_options_model(self) -> type[Options]:
 		"""
-		Export extension options [pydantic](https://github.com/pydantic/pydantic) model. 
+		Export extension options [pydantic](https://github.com/pydantic/pydantic) model.
 
 		:return: Extension options model.
 		:rtype: type[Options]

@@ -9,12 +9,12 @@ if TYPE_CHECKING:
 	from .custom import CustomSettingsModel as CustomSettingsModel
 
 class Parser(BaseRanobeParser["SourceOperator", "CustomSettingsModel"]):
-	"""Парсер."""
-	
+	"""Ranobe parser."""
+
 	#==========================================================================================#
-	# >>>>> OVERRIDABLE METHODS <<<<< #
+	# >>>>> OVERRIDED METHODS <<<<< #
 	#==========================================================================================#
-	
+
 	@override
 	def _amend(self, branch: Branch, chapter: Chapter) -> str | None:
 		"""
@@ -35,13 +35,13 @@ class Parser(BaseRanobeParser["SourceOperator", "CustomSettingsModel"]):
 		"""Parse title data witchout chapters content."""
 
 		pass
-	
+
 	@override
 	def _post_init(self):
 		"""Execute after instance initialization."""
 
 		pass
-	
+
 	@override
 	def _pre_saver(self):
 		"""Run before title saving in descriptive JSON file."""
