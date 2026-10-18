@@ -12,7 +12,7 @@ class Parser(BaseRanobeParser["SourceOperator", "CustomSettingsModel"]):
 	"""Ranobe parser."""
 
 	#==========================================================================================#
-	# >>>>> OVERRIDED METHODS <<<<< #
+	# >>>>> OVERRIDDEN METHODS <<<<< #
 	#==========================================================================================#
 
 	@override

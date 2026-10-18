@@ -17,7 +17,7 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 	"""Source operator."""
 
 	#==========================================================================================#
-	# >>>>> OVERRIDED METHODS <<<<< #
+	# >>>>> OVERRIDDEN METHODS <<<<< #
 	#==========================================================================================#
 
 	@override

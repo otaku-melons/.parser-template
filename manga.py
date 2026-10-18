@@ -12,7 +12,7 @@ class Parser(BaseMangaParser["SourceOperator", "CustomSettingsModel"]):
 	"""Manga parser."""
 
 	#==========================================================================================#
-	# >>>>> OVERRIDED METHODS <<<<< #
+	# >>>>> OVERRIDDEN METHODS <<<<< #
 	#==========================================================================================#
 
 	@override
