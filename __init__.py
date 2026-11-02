@@ -9,16 +9,12 @@ if TYPE_CHECKING:
 
 	from dublib.web_requestor import WebRequestor
 
-	from melon.core.base.parsers.components.images_downloader import (
+	from melon.core.base.parser.components.images_downloader import (
 		ImageDownloadingResult,
 	)
 
 class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 	"""Source operator."""
-
-	#==========================================================================================#
-	# >>>>> OVERRIDDEN METHODS <<<<< #
-	#==========================================================================================#
 
 	@override
 	def _authorize(self):

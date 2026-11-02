@@ -2,7 +2,7 @@ from typing import TYPE_CHECKING, override
 
 from melon.core.base.formats.base_format.branch import Branch
 from melon.core.base.formats.manga.chapter import Chapter
-from melon.core.base.parsers.manga import BaseMangaParser
+from melon.core.base.parser.presets import BaseMangaParser
 
 if TYPE_CHECKING:
 	from . import SourceOperator as SourceOperator
@@ -10,10 +10,6 @@ if TYPE_CHECKING:
 
 class Parser(BaseMangaParser["SourceOperator", "CustomSettingsModel"]):
 	"""Manga parser."""
-
-	#==========================================================================================#
-	# >>>>> OVERRIDDEN METHODS <<<<< #
-	#==========================================================================================#
 
 	@override
 	def _amend(self, branch: Branch, chapter: Chapter) -> str | None:
