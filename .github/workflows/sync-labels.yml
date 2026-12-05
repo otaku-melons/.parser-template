@@ -1,12 +1,12 @@
 name: Sync labels
 
+permissions:
+  issues: write
+
 on:
   workflow_dispatch:
   schedule:
     - cron: "0 0 * * 1"
-
-permissions:
-  issues: write
 
 jobs:
   call-workflow:

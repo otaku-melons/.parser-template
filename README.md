@@ -1,5 +1,5 @@
-# {PARSER_NAME}
-This is parser module for [Melon](https://github.com/otaku-melons/melon) management system that provides support of [{DOMAIN}](https://{DOMAIN}) source.
+# {package}
+Parser module for [Melon](https://github.com/otaku-melons/melon) management system that provides support of [{domain}](https://{domain}).
 
 ## Collections
 Table of available keys for `melon collect` command.
@@ -10,7 +10,7 @@ Table of available keys for `melon collect` command.
 | **&#x2011;&#x2011;pages** | ❌ | Number of requested catalog pages. |
 
 ## Custom settings
-Parser settings can be changed by editing file `{PARSER_NAME}.json` in configurations directory.
+Parser settings can be changed by editing file `{package}.json` in parser configuration directory.
 ```JSON
 "example_1": ""
 ```

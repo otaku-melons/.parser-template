@@ -1,15 +1,15 @@
 from typing import TYPE_CHECKING, override
 
 from melon.core.base.formats.base_format.branch import Branch
-from melon.core.base.formats.manga.chapter import Chapter
-from melon.core.base.parser.presets import BaseMangaParser
+from melon.core.base.formats.ranobe.chapter import Chapter
+from melon.core.base.parser.presets import BaseRanobeParser
 
 if TYPE_CHECKING:
-	from . import SourceOperator as SourceOperator
-	from .custom import CustomSettingsModel as CustomSettingsModel
+	from . import SourceOperator  # noqa: F401
+	from .settings.custom import CustomSettingsModel  # noqa: F401
 
-class Parser(BaseMangaParser["SourceOperator", "CustomSettingsModel"]):
-	"""Manga parser."""
+class Parser(BaseRanobeParser["SourceOperator", "CustomSettingsModel"]):
+	"""Ranobe parser."""
 
 	@override
 	def _amend(self, branch: Branch, chapter: Chapter) -> str | None:

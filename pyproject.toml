@@ -1,0 +1,16 @@
+[build-system]
+requires = ["uv-build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "package"
+version = "0.1.0"
+description = "Melon parser module for {domain}."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+	"melon>=1.0.0rc9",
+]
+
+[project.entry-points."melon.parsers"]
+package = "package"
