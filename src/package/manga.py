@@ -3,6 +3,7 @@ from typing import TYPE_CHECKING, override
 from melon.core.base.formats.base_format.branch import Branch
 from melon.core.base.formats.manga.chapter import Chapter
 from melon.core.base.parser.presets import BaseMangaParser
+from melon.core.base.parser.structs import AmendResult
 
 if TYPE_CHECKING:
 	from . import SourceOperator  # noqa: F401
@@ -12,16 +13,16 @@ class Parser(BaseMangaParser["SourceOperator", "CustomSettingsModel"]):
 	"""Manga parser."""
 
 	@override
-	def _amend(self, branch: Branch, chapter: Chapter) -> str | None:
+	def _amend(self, branch: Branch, chapter: Chapter) -> AmendResult | None:
 		"""
-		Amend chapter by content.
+		Amend chapter content.
 
-		:param branch: Title content branch.
-		:type branch: Branch
-		:param chapter: Chapter.
-		:type chapter: Chapter
-		:return: Optional additional message about amending result or `None`.
-		:rtype: str | None
+		Args:
+			branch (Branch): Branch.
+			chapter (Any): Chapter
+
+		Returns:
+			AmendResult | None: Amend result or `None` if success (result will be automatically created based on chapter content).
 		"""
 
 		pass
