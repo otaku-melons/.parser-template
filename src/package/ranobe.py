@@ -26,6 +26,7 @@ class Parser(BaseRanobeParser["SourceOperator", "CustomSettingsModel"]):
 		"""
 
 		pass
+
 	@override
 	def _parse(self):
 		"""Parse title data witchout chapters content."""

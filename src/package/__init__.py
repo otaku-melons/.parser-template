@@ -9,6 +9,7 @@ if TYPE_CHECKING:
 	from collections.abc import Sequence
 
 	from dublib.web_requestor import WebRequestor
+
 	from melon.core.base.parser.components.images_downloader import (
 		ImageDownloadingResult,
 	)
@@ -51,8 +52,13 @@ class SourceOperator(BaseSourceOperator[CustomSettingsModel]):
 			type[BaseModel]: Custom parser settings model.
 		"""
 
-
 		return CustomSettingsModel
+
+	@override
+	def _export_domain(self) -> str:
+		"""Export source domain."""
+
+		return ""
 
 	@override
 	def _export_source_properties(self) -> SourceProperties:
